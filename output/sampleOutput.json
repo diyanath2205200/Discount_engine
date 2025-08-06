@@ -1,0 +1,14 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 6037.88,
+      "justification": "High performer with long-term loyalty"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 3962.12,
+      "justification": "Moderate performance with potential for growth"
+    }
+  ]
+}
